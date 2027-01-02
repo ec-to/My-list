@@ -1,65 +1,65 @@
 #域名后缀匹配
-DOMAIN-SUFFIX,xiaomi.com
-DOMAIN-SUFFIX,huawei.com
-DOMAIN-SUFFIX,oppo.com
-DOMAIN-SUFFIX,quark.com
-DOMAIN-SUFFIX,qq.com
-DOMAIN-SUFFIX,weixin.com
-DOMAIN-SUFFIX,wechat.com
-DOMAIN-SUFFIX,allawnfs.com  #oppo ota域名
-DOMAIN-SUFFIX,pstatp.com
-DOMAIN-SUFFIX,ibyteimg.com
-DOMAIN-SUFFIX,weibo.com
-DOMAIN-SUFFIX,weibo.cn
-DOMAIN-SUFFIX,sina.cn
-DOMAIN-SUFFIX,quark.cn
-DOMAIN-SUFFIX,myqcloud.com
-DOMAIN-SUFFIX,aliyuncs.com
-DOMAIN-SUFFIX,clouddn.com
-DOMAIN-SUFFIX,qcloud.live
-DOMAIN-SUFFIX,servicewechat.com
-DOMAIN,ip.skk.moe
-DOMAIN-SUFFIX,googleapis.cn
-DOMAIN-SUFFIX,xn--ngstr-lra8j.com  #google开发者验证
-DOMAIN-SUFFIX,heytapdownload.com
-DOMAIN-SUFFIX,icloud.com.cn
-DOMAIN-SUFFIX,icloud-content.com.cn
-DOMAIN-SUFFIX,apple.com.cn
-DOMAIN-SUFFIX,novelquickapp.com #红果备用
-DOMAIN-SUFFIX,xhslink.com #小红书
-DOMAIN-SUFFIX,ele.me
-DOMAIN-SUFFIX,meituan.net
-DOMAIN-SUFFIX,meituan.com
-DOMAIN-SUFFIX,dianping.com   #大众
-DOMAIN-SUFFIX,sankuai.com   #北京三快（美团大众）
-DOMAIN-SUFFIX,dpfile.com   #大众cdn
-DOMAIN-SUFFIX,aliyun.com
-DOMAIN-SUFFIX,ework.lzstack.com    #小活儿平台
+DOMAIN-SUFFIX,xiaomi.com,DIRECT
+DOMAIN-SUFFIX,huawei.com,DIRECT
+DOMAIN-SUFFIX,oppo.com,DIRECT
+DOMAIN-SUFFIX,quark.com,DIRECT
+DOMAIN-SUFFIX,qq.com,DIRECT
+DOMAIN-SUFFIX,weixin.com,DIRECT
+DOMAIN-SUFFIX,wechat.com,DIRECT
+DOMAIN-SUFFIX,allawnfs.com,DIRECT  #oppo ota域名
+DOMAIN-SUFFIX,pstatp.com,DIRECT
+DOMAIN-SUFFIX,ibyteimg.com,DIRECT
+DOMAIN-SUFFIX,weibo.com,DIRECT
+DOMAIN-SUFFIX,weibo.cn,DIRECT
+DOMAIN-SUFFIX,sina.cn,DIRECT
+DOMAIN-SUFFIX,quark.cn,DIRECT
+DOMAIN-SUFFIX,myqcloud.com,DIRECT
+DOMAIN-SUFFIX,aliyuncs.com,DIRECT
+DOMAIN-SUFFIX,clouddn.com,DIRECT
+DOMAIN-SUFFIX,qcloud.live,DIRECT
+DOMAIN-SUFFIX,servicewechat.com,DIRECT
+DOMAIN,ip.skk.moe,DIRECT
+DOMAIN-SUFFIX,googleapis.cn,DIRECT
+DOMAIN-SUFFIX,xn--ngstr-lra8j.com,DIRECT  #google开发者验证
+DOMAIN-SUFFIX,heytapdownload.com,DIRECT
+DOMAIN-SUFFIX,icloud.com.cn,DIRECT
+DOMAIN-SUFFIX,icloud-content.com.cn,DIRECT
+DOMAIN-SUFFIX,apple.com.cn,DIRECT
+DOMAIN-SUFFIX,novelquickapp.com,DIRECT #红果备用
+DOMAIN-SUFFIX,xhslink.com,DIRECT #小红书
+DOMAIN-SUFFIX,ele.me,DIRECT
+DOMAIN-SUFFIX,meituan.net,DIRECT
+DOMAIN-SUFFIX,meituan.com,DIRECT
+DOMAIN-SUFFIX,dianping.com,DIRECT   #大众
+DOMAIN-SUFFIX,sankuai.com,DIRECT   #北京三快（美团大众）
+DOMAIN-SUFFIX,dpfile.com,DIRECT   #大众cdn
+DOMAIN-SUFFIX,aliyun.com,DIRECT
+DOMAIN-SUFFIX,ework.lzstack.com,DIRECT    #小活儿平台
 
 
 #关键词匹配
-DOMAIN-KEYWORD,tencent
-DOMAIN-KEYWORD,xiaomi
-DOMAIN-KEYWORD,quark
-DOMAIN-KEYWORD,douyin
-DOMAIN-KEYWORD,lanzou
-DOMAIN-KEYWORD,alipay
-DOMAIN-KEYWORD,oray
-DOMAIN-KEYWORD,heytap
-DOMAIN-KEYWORD,hongguo
-DOMAIN-KEYWORD,meituan
-DOMAIN-KEYWORD,dianpong
-DOMAIN-KEYWORD,sankuai  #北京三快（美团大众）
+DOMAIN-KEYWORD,tencent,DIRECT
+DOMAIN-KEYWORD,xiaomi,DIRECT
+DOMAIN-KEYWORD,quark,DIRECT
+DOMAIN-KEYWORD,douyin,DIRECT
+DOMAIN-KEYWORD,lanzou,DIRECT
+DOMAIN-KEYWORD,alipay,DIRECT
+DOMAIN-KEYWORD,oray,DIRECT
+DOMAIN-KEYWORD,heytap,DIRECT
+DOMAIN-KEYWORD,hongguo,DIRECT
+DOMAIN-KEYWORD,meituan,DIRECT
+DOMAIN-KEYWORD,dianpong,DIRECT
+DOMAIN-KEYWORD,sankuai,DIRECT  #北京三快（美团大众）
 
 
 
 #应用包名
-PROCESS-NAME,com.eg.android.AlipayGphone  #支付宝
-PROCESS-NAME,com.tencent.mm #微信
-PROCESS-NAME,com.taobao.taobao #淘宝
-PROCESS-NAME,com.unionpay  #云闪付
-PROCESS-NAME,com.xiaomi.smarthome  #米家
-PROCESS-NAME,com.sankuai.meituan  #美团
-PROCESS-NAME,com.dianping.v1  #大众
-PROCESS-NAME,com.sankuai.meituan.takeoutnew  #美团外卖
-PROCESS-NAME,me.ele  #饿了么
+PROCESS-NAME,com.eg.android.AlipayGphone,DIRECT  #支付宝
+PROCESS-NAME,com.tencent.mm,DIRECT #微信
+PROCESS-NAME,com.taobao.taobao,DIRECT #淘宝
+PROCESS-NAME,com.unionpay,DIRECT  #云闪付
+PROCESS-NAME,com.xiaomi.smarthome,DIRECT  #米家
+PROCESS-NAME,com.sankuai.meituan,DIRECT  #美团
+PROCESS-NAME,com.dianping.v1,DIRECT  #大众
+PROCESS-NAME,com.sankuai.meituan.takeoutnew,DIRECT  #美团外卖
+PROCESS-NAME,me.ele,DIRECT  #饿了么
