@@ -20,7 +20,6 @@ DOMAIN-SUFFIX,clouddn.com,DIRECT
 DOMAIN-SUFFIX,qcloud.live,DIRECT
 DOMAIN-SUFFIX,servicewechat.com,DIRECT
 DOMAIN,ip.skk.moe,DIRECT
-DOMAIN-SUFFIX,googleapis.cn,DIRECT
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com,DIRECT  #google开发者验证
 DOMAIN-SUFFIX,heytapdownload.com,DIRECT
 DOMAIN-SUFFIX,apple.com.cn,DIRECT
