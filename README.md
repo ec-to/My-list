@@ -4,12 +4,12 @@
 ## 地址
  直连地址
 
-https://raw.githubusercontent.com/ec-to/My-list/main/DIRECT.list
+https://raw.githubusercontent.com/ec-to/My-list/main/DIRECT.yaml
 
 
  代理地址
 
-https://raw.githubusercontent.com/ec-to/My-list/main/PROXY.list
+https://raw.githubusercontent.com/ec-to/My-list/main/PROXY.yaml
 
 ## 加速域名
 
@@ -31,11 +31,11 @@ https://ghproxy.org/
   在线直连: # 在线自定义直连域名列表
     <<: *Classical
     path: ./etc/在线直连.list  
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/ec-to/My-list/main/DIRECT.list"
+    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/ec-to/My-list/main/DIRECT.yaml"
   在线代理: # 在线自定义直连域名列表
     <<: *Classical
     path: ./etc/在线代理.list  
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/ec-to/My-list/main/PROXY.list"
+    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/ec-to/My-list/main/PROXY.yaml"
 ```
 
 路由配置
