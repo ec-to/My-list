@@ -1,5 +1,6 @@
 #域名后缀匹配
 DOMAIN-SUFFIX,xiaomi.com,DIRECT
+DOMAIN-SUFFIX,amap.com,DIRECT
 DOMAIN-SUFFIX,huawei.com,DIRECT
 DOMAIN-SUFFIX,oppo.com,DIRECT
 DOMAIN-SUFFIX,quark.com,DIRECT
@@ -22,8 +23,6 @@ DOMAIN,ip.skk.moe,DIRECT
 DOMAIN-SUFFIX,googleapis.cn,DIRECT
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com,DIRECT  #google开发者验证
 DOMAIN-SUFFIX,heytapdownload.com,DIRECT
-DOMAIN-SUFFIX,icloud.com.cn,DIRECT
-DOMAIN-SUFFIX,icloud-content.com.cn,DIRECT
 DOMAIN-SUFFIX,apple.com.cn,DIRECT
 DOMAIN-SUFFIX,novelquickapp.com,DIRECT #红果备用
 DOMAIN-SUFFIX,xhslink.com,DIRECT #小红书
@@ -34,10 +33,12 @@ DOMAIN-SUFFIX,dianping.com,DIRECT   #大众
 DOMAIN-SUFFIX,sankuai.com,DIRECT   #北京三快（美团大众）
 DOMAIN-SUFFIX,dpfile.com,DIRECT   #大众cdn
 DOMAIN-SUFFIX,aliyun.com,DIRECT
-DOMAIN-SUFFIX,ework.lzstack.com,DIRECT    #小活儿平台
+DOMAIN,ework.lzstack.com,DIRECT    #小活儿平台
+DOMAIN,map.baidu.com,DIRECT
 
 # Apple 中国大陆专用服务
 DOMAIN-SUFFIX,icloud.com.cn,DIRECT # 中国大陆 iCloud 云服务
+DOMAIN-SUFFIX,icloud-content.com.cn,DIRECT
 DOMAIN-SUFFIX,apzones.com,DIRECT # 中国大陆 iCloud 相关服务
 DOMAIN,cdn-cn.apple-mapkit.com,DIRECT # 中国大陆 Apple 地图 CDN
 DOMAIN,gspe19-cn-ssl.ls.apple.com,DIRECT # 中国大陆地图数据
@@ -47,6 +48,12 @@ DOMAIN-SUFFIX,ls.apple.com,DIRECT # Apple 位置服务
 DOMAIN-SUFFIX,apple.com.cn,DIRECT # Apple 中国大陆官网及相关服务
 
 #关键词匹配
+DOMAIN-KEYWORD,alibaba,DIRECT
+DOMAIN-KEYWORD,oplus,DIRECT
+DOMAIN-KEYWORD,oneplus,DIRECT
+DOMAIN-KEYWORD,oppo,DIRECT
+DOMAIN-KEYWORD,vivo,DIRECT
+DOMAIN-KEYWORD,huawei,DIRECT
 DOMAIN-KEYWORD,tencent,DIRECT
 DOMAIN-KEYWORD,xiaomi,DIRECT
 DOMAIN-KEYWORD,quark,DIRECT
